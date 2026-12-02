@@ -1,0 +1,13 @@
+.:5353 {
+    score {
+        rules rules.yaml
+        state state.json
+        http :8080
+        block nxdomain
+        timezone Asia/Tokyo
+    }
+    cache 300
+    forward . 1.1.1.1 8.8.8.8
+    errors
+    log
+}

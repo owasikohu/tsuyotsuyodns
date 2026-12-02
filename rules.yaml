@@ -1,0 +1,21 @@
+# score_per_min: points added per minute of use (1-minute buckets)
+# budget_min:    minutes per day before the domain is blocked (0 = unlimited)
+rules:
+  - domain: youtube.com
+    score_per_min: -2
+    budget_min: 30
+  - domain: x.com
+    score_per_min: -2
+    budget_min: 30
+  - domain: instagram.com
+    score_per_min: -2
+    budget_min: 30
+  - domain: github.com
+    score_per_min: 1
+    budget_min: 0
+  - domain: stackoverflow.com
+    score_per_min: 1
+    budget_min: 0
+  - domain: wikipedia.org
+    score_per_min: 1
+    budget_min: 0
